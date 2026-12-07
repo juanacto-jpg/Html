@@ -1,0 +1,6 @@
+{
+  "name": "FotoPliego",
+  "description": "Organiza, comprime al 60% y comenta tus fotografías desde cámara o galería en láminas adaptables 3×4 o 3×3 listas para exportar a PDF y Word.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
