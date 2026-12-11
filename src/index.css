@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
   --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
@@ -7,6 +8,17 @@
 }
 
 @layer base {
+  :root,
+  :root.light {
+    color-scheme: only light;
+    background-color: #fafaf9;
+  }
+
+  :root.dark {
+    color-scheme: only dark;
+    background-color: #0c0a09;
+  }
+
   html {
     font-family: var(--font-sans);
   }
